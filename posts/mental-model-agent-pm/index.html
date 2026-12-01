@@ -3,13 +3,14 @@
         var t = localStorage.getItem('epm-theme');
         if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
       } catch (e) {}
-    </script><title>PM Mental Model: Mastering Agents Without Losing Control for PM assets</title><meta name="description" content="Practical framework for product managers using AI coding agents for Product Management Assets . From prompts to production—code it yourself"><link rel="canonical" href="https://employablepm.com/posts/mental-model-agent-pm/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Working with (coding) agent as PM; My mental model","datePublished":"2026-02-14","description":"Practical framework for product managers using AI coding agents for Product Management Assets . From prompts to production—code it yourself","author":{"@type":"Person","name":"Amir Baruch","url":"https://employablepm.com/about/"}}</script><link rel="alternate" type="application/rss+xml" title="Employable PM" href="/rss.xml"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><script async src="https://www.googletagmanager.com/gtag/js?id=G-E7B0GZGWFV"></script><script type="module">window.dataLayer=window.dataLayer||[];function a(){dataLayer.push(arguments)}a("js",new Date);a("config","G-E7B0GZGWFV");</script><link rel="stylesheet" href="/_astro/about.1-QKKWys.css"></head> <body> <div class="wrap"> <header class="site-header"> <a class="site-name" href="/">Employable&nbsp;PM<span class="dot">.</span></a> <nav class="site-nav" aria-label="Main"> <a href="/">Posts</a> <a href="/about/">About</a> <a href="/talks/">Talks</a> <a href="/rss.xml" data-ga-event="rss_click">RSS</a> <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark and light mode" title="Toggle dark / light mode"> <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg> <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg> </button> </nav> </header> <main>  <article> <p class="kicker"> 2026-02-14  </p> <h1>Working with (coding) agent as PM; My mental model</h1> <div class="prose"> <p>In the previous <a href="https://employablepm.com/posts/pm-sweet-spot-copilot-vscode">post</a> I claimed that a coding agent (e.g. Github Copilot, Cursor, Claude Code, Codex,etc) is the sweet spot for PMs. I focused on what makes that environment better than the alternative chat / agent UI experiences (e.g. MSFT copilot, Confluence Rovo). </p>
+    </script><title>PM Mental Model: Mastering Agents Without Losing Control for PM assets</title><meta name="description" content="Practical framework for product managers using AI coding agents for Product Management Assets . From prompts to production—code it yourself"><link rel="canonical" href="https://employablepm.com/posts/mental-model-agent-pm/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Working with (coding) agent as PM; My mental model","datePublished":"2026-02-14","description":"Practical framework for product managers using AI coding agents for Product Management Assets . From prompts to production—code it yourself","author":{"@type":"Person","name":"Amir Baruch","url":"https://employablepm.com/about/"}}</script><link rel="alternate" type="application/rss+xml" title="Employable PM" href="/rss.xml"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><script async src="https://www.googletagmanager.com/gtag/js?id=G-E7B0GZGWFV"></script><script type="module">window.dataLayer=window.dataLayer||[];function a(){dataLayer.push(arguments)}a("js",new Date);a("config","G-E7B0GZGWFV");</script><link rel="stylesheet" href="/_astro/about.Dr6zIS85.css"></head> <body> <div class="wrap"> <header class="site-header"> <a class="site-name" href="/">Employable&nbsp;PM<span class="dot">.</span></a> <nav class="site-nav" aria-label="Main"> <a href="/">Posts</a> <a href="/about/">About</a> <a href="/talks/">Talks</a> <a href="/rss.xml" data-ga-event="rss_click">RSS</a> <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark and light mode" title="Toggle dark / light mode"> <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg> <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg> </button> </nav> </header> <main>  <article> <p class="kicker"> 2026-02-14  </p> <h1>Working with (coding) agent as PM; My mental model</h1> <p class="byline">By <a href="/about/">Amir Baruch</a></p> <div class="prose"> <p>A coding agent works best when you give it four things. Personas, product context, templates, and super prompts.</p>
+<p>In the previous <a href="https://employablepm.com/posts/pm-sweet-spot-copilot-vscode">post</a> I claimed that a coding agent (e.g. Github Copilot, Cursor, Claude Code, Codex,etc) is the sweet spot for PMs. I focused on what makes that environment better than the alternative chat / agent UI experiences (e.g. MSFT copilot, Confluence Rovo). </p>
 <p>In this post I will take you through my mental model of working with the coding agent so you could put that setup to test. </p>
-<h1 id="what-is-it-good-for">What is it good for?</h1>
+<h2 id="what-is-it-good-for">What is it good for?</h2>
 <p>Coding agent is where I start most of my activities these days. It could be a strategy document, product discovery brainstorming, product analytics requirements, writing presentations and preparing for a meeting with an executive. Basically… everything.</p>
 <p>It is also important to pick the right model for the task at hand and to keep your budget under control. 
 With simple tasks you will be fine with the free models (e.g. GPT-4.1) but with the more involved tasks you want models that can reason. You can’t go wrong with Claude Sonnet 4.5. Claude Opus 4.5 and 6 are overkill for PM tasks imho.</p>
-<h1 id="the-mental-model">The Mental Model</h1>
+<h2 id="what-is-the-mental-model">What is the mental model?</h2>
 <p>The model has 4 components:</p>
 <ul>
 <li>Persona(s) / Agent</li>
@@ -30,35 +31,23 @@ They now all have names, beliefs and sometimes even attitude.</p>
 <p>I create a virtual persona for every real or imaginary role I would like to consult with. I have platform PM, experiences PM, GPM, Designer, Data Analysis, Data Scientist, Engineering Manager, HRBP and Executives. But I also create ones that do not exist in my real org, such as the creator of <a href="https://youtu.be/Iwpi1Lm6dFo?si=8iu2tXmsXiKlKykV">Death by Powerpoint</a> to help me with creating a compelling presentation. </p>
 <p>Here are the headers of the each persona (not a final list. feel free to experiment. it’s fun)</p>
 <ul>
-<li>
-<h1 id="name">Name</h1>
-</li>
-<li>
-<h1 id="role">Role</h1>
-</li>
-<li>
-<h1 id="scope">Scope </h1>
-</li>
-<li>
-<h1 id="attitude--mindset">Attitude &#x26; Mindset</h1>
-</li>
-<li>
-<h1 id="core-responsibilities">Core Responsibilities</h1>
-</li>
-<li>
-<h1 id="core-beliefs">Core beliefs</h1>
-</li>
+<li><strong>Name</strong></li>
+<li><strong>Role</strong></li>
+<li><strong>Scope</strong></li>
+<li><strong>Attitude &#x26; Mindset</strong></li>
+<li><strong>Core Responsibilities</strong></li>
+<li><strong>Core beliefs</strong>
+I let the coding agent itself create these, but I give it help with linkedin profiles of people I want the persona to resemble, or links to influencers or techniques I would like that persona to follow.
+Notice that scope could point to the product context and there is no need to redefine it here (again <strong>DRY</strong> - don’t repeat yourself).</li>
 </ul>
-<p>I let the coding agent itself create these, but I give it help with linkedin profiles of people I want the persona to resemble, or links to influencers or techniques I would like that persona to follow.
-Notice that scope could point to the product context and there is no need to redefine it here (again <strong>DRY</strong> - don’t repeat yourself).</p>
-<p><strong>Super Prompt</strong> is also an interesting component. In retrospect perhaps the term <strong>meeting</strong> is a better fit. In the super prompt I “invite” the different personas to the “room” where the room is the context of the coding agent’s chat conversation.
-I let the coding agent play the role of this persona or that persona, and instruct them to interview me based on the topic at hand.
+<p><strong>Super Prompt</strong> is also an interesting component. In retrospect perhaps the term <strong>meeting</strong> is a better fit. In the super prompt I “invite” the different personas to the “room” where the room is the context of the coding agent’s chat conversation.</p>
+<p>I let the coding agent play the role of this persona or that persona, and instruct them to interview me based on the topic at hand.
 Finally I ask the agent to generate a document based on a known template (again DRY) or write directly with MCP to the DB.</p>
 <p>Here is a structure of exploratory data analysis exercise.</p>
 <p><strong>Step 1</strong>: Agent asks guiding questions about your analysis need
 <strong>Step 2:</strong> Agent (as Alex, Product Analyst) challenges metrics, data quality, and rigor
-<strong>Step 3:</strong> Agent (as Alexia Ford, Group PM) challenges strategic alignment and business impact
-<strong>Step 4:</strong> Agent (as Casey Morgan, UX Designer) challenges user context and design implications (if relevant)
+<strong>Step 3:</strong> Agent (as Alexia Ford, Group PM) challenges strategic alignment and business impact</p>
+<p><strong>Step 4:</strong> Agent (as Casey Morgan, UX Designer) challenges user context and design implications (if relevant)
 <strong>Step 5:</strong> Agent guides refinement and consensus-building
 <strong>Step 6:</strong> Agent generates final Exploratory Data Analysis Document (ready to write into Jira with MCP)
 <strong>No manual back-and-forth needed.</strong> The agent asks follow-ups, captures responses, and auto-refines until complete</p>
